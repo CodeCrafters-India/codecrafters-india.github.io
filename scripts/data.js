@@ -207,7 +207,8 @@
         desc: "High-clarity desktop audio enhancement and sound control utility engineered for crisp playback, custom EQ tuning, and lightweight system performance.",
         tags: ["Custom EQ Profiles", "Low-Overhead Playback", "Desktop Utility"],
         repoUrl: "https://github.com/Rajkumsr/Soniq-Max",
-        releasesUrl: "https://github.com/Rajkumsr/Soniq-Max/releases"
+        releasesUrl: "https://github.com/Rajkumsr/Soniq-Max/releases/tag/v2.5.0",
+        releaseLabel: "Download v2.5.0"
       },
       {
         badge: "Open Source • Windows System Utility",

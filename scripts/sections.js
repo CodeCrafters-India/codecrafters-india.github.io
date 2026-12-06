@@ -145,7 +145,7 @@
             <div class="oss-meta-strip">${meta}</div>
             <div class="oss-actions">
               <a href="${proj.repoUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-oss-primary btn-md">View on GitHub</a>
-              <a href="${proj.releasesUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-oss-secondary btn-md">Download Release</a>
+              <a href="${proj.releasesUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-oss-secondary btn-md">${proj.releaseLabel || "Download Release"}</a>
             </div>
           </article>
         `;

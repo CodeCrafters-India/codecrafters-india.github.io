@@ -271,6 +271,69 @@
         desc: "Real-time object detection and inspection pipelines alongside automated Python data processing, Git workflows, and Linux/Windows/Azure deployment.",
         tech: ["YOLOv5", "OpenCV", "Git", "CI/CD", "Linux / Windows", "Microsoft Azure"]
       }
+    ],
+
+    techMarquee: [
+      {
+        name: "Python",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2c-3.2 0-3 1.4-3 1.4V6h6v1H7.2S4 6.6 4 10.2c0 3.6 2.8 3.5 2.8 3.5H8.5v-1.8s-.1-2.8 2.8-2.8h4.2s2.5 0 2.5-2.4V4.4S18.4 2 12 2z" fill="#1868D8"/><circle cx="10" cy="4.3" r="0.8" fill="#FFFFFF"/><path d="M12 22c3.2 0 3-1.4 3-1.4V18H9v-1h7.8s3.2.4 3.2-3.2c0-3.6-2.8-3.5-2.8-3.5h-1.7v1.8s.1 2.8-2.8 2.8H8.5s-2.5 0-2.5 2.4v2.3S5.6 22 12 22z" fill="#E88840"/><circle cx="14" cy="19.7" r="0.8" fill="#FFFFFF"/></svg>`
+      },
+      {
+        name: "Flask",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6"/><path d="M10 3v5.5L5.2 17.4A2 2 0 0 0 7 20h10a2 2 0 0 0 1.8-2.6L14 8.5V3"/><path d="M7.5 14h9" stroke="#28D09E"/></svg>`
+      },
+      {
+        name: "FastAPI",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#0B9671"/><path d="M13 6.5L8.2 13h3.6l-.8 4.5 4.8-6.5h-3.6l.8-4.5z" fill="#FFFFFF"/></svg>`
+      },
+      {
+        name: "React",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="2.1" fill="#1868D8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" stroke="#1868D8" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)" stroke="#1868D8" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)" stroke="#1868D8" stroke-width="1.5"/></svg>`
+      },
+      {
+        name: "Flutter",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14.3 2L4.5 11.8l3 3L20.3 2h-6z" fill="#38BDF8"/><path d="M14.3 11L9 16.3l3 3 2.3-2.3 5-5h-5z" fill="#1868D8"/><path d="M12 19.3l2.3 2.3h5l-5-5-2.3 2.7z" fill="#0F172A"/></svg>`
+      },
+      {
+        name: "LangChain",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B9671" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a4.5 4.5 0 0 0 6.4.4l2.1-2.1a4.5 4.5 0 0 0-6.4-6.4L10.8 6"/><path d="M14 11a4.5 4.5 0 0 0-6.4-.4l-2.1 2.1a4.5 4.5 0 0 0 6.4 6.4l1.3-1.2" stroke="#1868D8"/></svg>`
+      },
+      {
+        name: "LangGraph",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="1.7" aria-hidden="true"><circle cx="6" cy="7" r="2.5" fill="#28D09E" stroke="#0B9671"/><circle cx="18" cy="7" r="2.5" fill="#1868D8" stroke="#1254B5"/><circle cx="12" cy="18" r="2.5" fill="#E88840" stroke="#C75F18"/><path d="M8.3 8.2l3 7.5M15.7 8.2l-3 7.5M8.5 7h7" stroke-linecap="round"/></svg>`
+      },
+      {
+        name: "LLMs & RAG",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1868D8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 14l2 2 4-4" stroke="#0B9671"/></svg>`
+      },
+      {
+        name: "SQL & MySQL",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1868D8" stroke-width="1.75" aria-hidden="true"><ellipse cx="12" cy="6" rx="7.5" ry="3" fill="#EDF4FF"/><path d="M4.5 6v12c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3V6"/><path d="M4.5 12c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3" stroke="#E88840"/></svg>`
+      },
+      {
+        name: "Vector DBs",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B9671" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2.5 20 7 20 17 12 21.5 4 17 4 7" fill="#E8FBF5"/><circle cx="12" cy="12" r="2.3" fill="#1868D8" stroke="none"/><path d="M12 9.7V5M14 13.2l4 2.3M10 13.2l-4 2.3"/></svg>`
+      },
+      {
+        name: "YOLOv5",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C75F18" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><rect x="8" y="8" width="8" height="8" rx="1.5" fill="#FFF4EC" stroke="#1868D8"/></svg>`
+      },
+      {
+        name: "OpenCV",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5a4 4 0 1 0 3.4 6.1L12 7.5l-1.8 1A2 2 0 1 1 12 5.5v-2z" fill="#F06050"/><path d="M7.5 13a4 4 0 1 0 3.5 6l-1.5-2.6a2 2 0 1 1-1-3.4H7.5z" fill="#28D09E"/><path d="M16.5 13a4 4 0 1 1-3.5 6l1.5-2.6a2 2 0 1 0 1-3.4h1z" fill="#1868D8"/></svg>`
+      },
+      {
+        name: "Git & CI/CD",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D94638" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.2" fill="#FEF1EF"/><circle cx="18" cy="8" r="2.2" fill="#FEF1EF"/><circle cx="6" cy="18" r="2.2" fill="#FEF1EF"/><path d="M6 8.2v7.6M18 10.2c0 3.2-12 1.8-12 5.6"/></svg>`
+      },
+      {
+        name: "Linux & Windows",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="15" rx="2" fill="#F1F5F9"/><polyline points="7 10 10 12.5 7 15" stroke="#1868D8"/><line x1="12.5" y1="15" x2="16.5" y2="15" stroke="#0B9671"/></svg>`
+      },
+      {
+        name: "Microsoft Azure",
+        svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.2 3.5L6.5 18.5h4.2l1.6-3.8h5.3l1.6 3.8h2.8L15.4 3.5h-2.2z" fill="#1868D8"/><path d="M3 18.5h4.6l4.7-10.5L9.8 4.2 3 18.5z" fill="#38BDF8"/></svg>`
+      }
     ]
   };
 })((window.CCI = window.CCI || {}));

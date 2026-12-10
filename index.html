@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles.css?v=10" />
 </head>
 <body data-page="home">
   <!-- Shared Sticky Navbar -->
@@ -224,6 +224,14 @@
       </div>
     </section>
 
+    <!-- Technology Stack Marquee -->
+    <section class="tech-marquee-band" aria-label="Core Technologies">
+      <div class="container tech-marquee-head">
+        <span class="tech-marquee-label">Technologies We Build With</span>
+      </div>
+      <div data-tech-marquee></div>
+    </section>
+
     <!-- 3. Solutions at a Glance (Directory to Dedicated Pages) -->
     <section class="section" id="solutions">
       <div class="container">
@@ -353,7 +361,8 @@
 
   <!-- Modular Scripts -->
   <script defer src="components/layout.js?v=8"></script>
-  <script defer src="scripts/data.js"></script>
+  <script defer src="scripts/data.js?v=10"></script>
+  <script defer src="scripts/sections.js?v=10"></script>
   <script defer src="scripts/lan-monitor.js"></script>
   <script defer src="scripts/main.js"></script>
 </body>

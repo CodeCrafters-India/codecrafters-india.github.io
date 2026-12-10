@@ -233,6 +233,33 @@
       .join("");
   }
 
+  function renderTechMarquee() {
+    const mounts = document.querySelectorAll("[data-tech-marquee]");
+    const items = CCI.DATA?.techMarquee;
+    if (!mounts.length || !items?.length) return;
+
+    const buildGroup = (hidden) =>
+      `<div class="tech-marquee-group"${hidden ? ' aria-hidden="true"' : ""}>${items
+        .map(
+          (item) =>
+            `<div class="tech-marquee-item">${item.svg}<span>${item.name}</span></div>`
+        )
+        .join("")}</div>`;
+
+    const markup = `
+      <div class="tech-marquee-viewport" aria-label="Technologies we work with">
+        <div class="tech-marquee-track">
+          ${buildGroup(false)}
+          ${buildGroup(true)}
+        </div>
+      </div>
+    `;
+
+    mounts.forEach((mount) => {
+      mount.innerHTML = markup;
+    });
+  }
+
   CCI.initSections = function () {
     renderSecondaryProducts();
     renderComparison();
@@ -240,6 +267,7 @@
     renderOpenSource();
     renderProcessSteps();
     renderFreelanceTechStack();
+    renderTechMarquee();
     initRkModuleTabs();
   };
 })((window.CCI = window.CCI || {}));

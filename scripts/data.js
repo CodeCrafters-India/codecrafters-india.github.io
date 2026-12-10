@@ -113,9 +113,9 @@
     secondaryProducts: [
       {
         badge: "Retail & Distribution",
-        meta: "Android • Offline-First",
+        meta: "Flutter • Android • Offline-First",
         title: "e-Billing & POS Suite",
-        lead: "High-speed billing, stock control, and customer credit management built for Indian shopkeepers, pharmacies, and wholesale distributors.",
+        lead: "High-speed billing, stock control, and customer credit management built with Flutter for Indian shopkeepers, retail stores, pharmacies, and wholesale distributors.",
         features: [
           "Fast GST-ready invoicing (thermal & A4 print formats)",
           "Real-time inventory tracking with low-stock & expiry alerts",
@@ -135,13 +135,13 @@
       },
       {
         badge: "Bespoke Engineering",
-        meta: "Python / FastAPI",
+        meta: "Python • Flask / FastAPI • LangGraph",
         title: "Custom AI & Workflow Automation",
-        lead: "Tailored desktop and local-server software engineered around your existing spreadsheets, hardware, and daily operational bottlenecks.",
+        lead: "Tailored AI agents, RAG document intelligence, and full-stack software engineered around your CRM, WhatsApp, and daily operational bottlenecks.",
         features: [
-          "Tailored Python / FastAPI desktop tools & local dashboards",
-          "Automated WhatsApp & CRM lead follow-up pipelines",
-          "Clean legacy database migration from old Access, Excel, or FoxPro systems"
+          "CRM-connected AI sales agents & conversational WhatsApp follow-up workflows",
+          "Document Intelligence (RAG) using LangChain, LangGraph & Vector DBs for PDF Q&A",
+          "Python / Flask / REST APIs, React dashboards, SQL/MySQL migrations & OpenCV vision"
         ],
         secondaryAction: {
           label: "Discuss Custom Build",
@@ -239,6 +239,37 @@
         tag: "Enablement",
         title: "Training & Local Support",
         desc: "Fast onboarding for your staff with direct developer support—remote or on-site across Maharashtra."
+      }
+    ],
+
+    freelanceServices: [
+      {
+        variant: "teal",
+        category: "Generative AI & Agents",
+        title: "AI Sales Agents & WhatsApp Automation",
+        desc: "CRM-connected agentic workflows that update lead interest, schedule follow-ups, and power conversational customer communication on WhatsApp.",
+        tech: ["LLMs", "LangChain", "LangGraph", "Agentic AI", "Prompt Engineering"]
+      },
+      {
+        variant: "blue",
+        category: "Document Intelligence & Backend",
+        title: "RAG Systems, Python APIs & SQL Databases",
+        desc: "Natural-language business intelligence and PDF Q&A backends built on structured Python REST APIs, relational SQL/MySQL stores, and vector search.",
+        tech: ["Python", "Flask", "REST APIs", "RAG", "NLP", "Vector DBs", "SQL / MySQL"]
+      },
+      {
+        variant: "orange",
+        category: "Web & Mobile Applications",
+        title: "React Web Portals & Flutter Mobile Apps",
+        desc: "Responsive web interfaces and offline-first Android billing/POS apps engineered for fast daily counter and clinic operations.",
+        tech: ["React", "Flutter", "Offline-First Sync", "Windows / LAN Web"]
+      },
+      {
+        variant: "coral",
+        category: "Vision & Engineering Delivery",
+        title: "Computer Vision, QA Automation & CI/CD",
+        desc: "Real-time object detection and inspection pipelines alongside automated Python data processing, Git workflows, and Linux/Windows/Azure deployment.",
+        tech: ["YOLOv5", "OpenCV", "Git", "CI/CD", "Linux / Windows", "Microsoft Azure"]
       }
     ]
   };

@@ -212,12 +212,34 @@
     });
   }
 
+  function renderFreelanceTechStack() {
+    const mount = document.getElementById("freelanceServicesMount");
+    if (!mount || !CCI.DATA?.freelanceServices) return;
+
+    mount.innerHTML = CCI.DATA.freelanceServices
+      .map((svc) => {
+        const pills = svc.tech
+          .map((t) => `<span class="tech-pill">${t}</span>`)
+          .join("");
+        return `
+          <article class="tech-card tech-card-${svc.variant}">
+            <span class="tech-category">${svc.category}</span>
+            <h3>${svc.title}</h3>
+            <p>${svc.desc}</p>
+            <div class="tech-pill-list">${pills}</div>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
   CCI.initSections = function () {
     renderSecondaryProducts();
     renderComparison();
     renderArchitecture();
     renderOpenSource();
     renderProcessSteps();
+    renderFreelanceTechStack();
     initRkModuleTabs();
   };
 })((window.CCI = window.CCI || {}));

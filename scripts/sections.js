@@ -212,11 +212,11 @@
     });
   }
 
-  function renderFreelanceTechStack() {
-    const mount = document.getElementById("freelanceServicesMount");
-    if (!mount || !CCI.DATA?.freelanceServices) return;
+  function renderCustomTechStack() {
+    const mount = document.getElementById("customServicesMount");
+    if (!mount || !CCI.DATA?.customServices) return;
 
-    mount.innerHTML = CCI.DATA.freelanceServices
+    mount.innerHTML = CCI.DATA.customServices
       .map((svc) => {
         const pills = svc.tech
           .map((t) => `<span class="tech-pill">${t}</span>`)
@@ -348,7 +348,7 @@
     renderArchitecture();
     renderOpenSource();
     renderProcessSteps();
-    renderFreelanceTechStack();
+    renderCustomTechStack();
     renderTechMarquee();
     renderLabCompatibility();
     renderLicensingModels();

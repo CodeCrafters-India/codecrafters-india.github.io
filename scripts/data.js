@@ -242,7 +242,7 @@
       }
     ],
 
-    freelanceServices: [
+    customServices: [
       {
         variant: "teal",
         category: "Generative AI & Agents",
@@ -388,7 +388,7 @@
       },
       {
         variant: "teal",
-        badge: "Freelance & B2B Custom",
+        badge: "Custom B2B & AI Solutions",
         title: "Custom AI & App Engineering",
         subtitle: "Fixed-scope or milestone builds engineered directly by our team.",
         points: [

@@ -133,7 +133,11 @@
 
           <div class="footer-bottom">
             <span>&copy; 2026 CodeCraftersIndia. Built in India for Indian Businesses &amp; Open Source.</span>
-            <span class="mono-meta">Offline-First • Local LAN • Open Source</span>
+            <div class="footer-legal-links">
+              <a href="privacy.html">Privacy Policy</a>
+              <span aria-hidden="true">•</span>
+              <a href="terms.html">Terms of Service</a>
+            </div>
           </div>
         </div>
       </footer>

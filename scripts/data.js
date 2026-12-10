@@ -9,8 +9,8 @@
     lanSamples: [
       {
         sampleId: "SMP-26041",
-        patientLabel: "CBC 5-Part • OPD Desk 01",
-        analyzer: "Hematology 5-Part",
+        patientLabel: "CBC Panel • OPD Desk 01 (Port 5000 HL7)",
+        analyzer: "Mindray BC-5000",
         params: [
           { name: "WBC", val: "12.8", unit: "10^3/uL", ref: "4.0 - 11.0", flag: "HIGH" },
           { name: "RBC", val: "4.62", unit: "10^6/uL", ref: "4.50 - 5.90", flag: "NORMAL" },
@@ -19,32 +19,32 @@
           { name: "MCV", val: "76.2", unit: "fL", ref: "80.0 - 100.0", flag: "LOW" }
         ],
         frames: [
-          "H|\\^&|||Mindray^BC5000^LAN|||P|1",
-          "P|1||SMP-26041||OPD_01",
-          "R|1|^^^WBC|12.8|10^3/uL||H||F"
+          "MSH|^~\\&|Mindray|BC5000|RKLabCore|Clinic||ORU^R01|26041|P|2.3.1",
+          "PID|1||SMP-26041||OPD_01",
+          "OBX|1|NM|WBC||12.8|10^3/uL|4.0-11.0|H|||F"
         ]
       },
       {
         sampleId: "SMP-26042",
-        patientLabel: "CBC + Platelets • Ward B",
-        analyzer: "Hematology 5-Part",
+        patientLabel: "LFT & Glycemic • Port 5001 ASTM",
+        analyzer: "Erba Chem 5X",
         params: [
-          { name: "WBC", val: "6.4", unit: "10^3/uL", ref: "4.0 - 11.0", flag: "NORMAL" },
-          { name: "RBC", val: "5.14", unit: "10^6/uL", ref: "4.50 - 5.90", flag: "NORMAL" },
-          { name: "HGB", val: "14.6", unit: "g/dL", ref: "13.0 - 17.0", flag: "NORMAL" },
-          { name: "PLT", val: "92", unit: "10^3/uL", ref: "150 - 450", flag: "LOW" },
-          { name: "MCV", val: "86.5", unit: "fL", ref: "80.0 - 100.0", flag: "NORMAL" }
+          { name: "FBS", val: "148", unit: "mg/dL", ref: "70 - 110", flag: "HIGH" },
+          { name: "SGPT", val: "62", unit: "U/L", ref: "7 - 56", flag: "HIGH" },
+          { name: "SGOT", val: "34", unit: "U/L", ref: "5 - 40", flag: "NORMAL" },
+          { name: "BIL-T", val: "0.92", unit: "mg/dL", ref: "0.2 - 1.2", flag: "NORMAL" },
+          { name: "CREAT", val: "1.05", unit: "mg/dL", ref: "0.7 - 1.3", flag: "NORMAL" }
         ],
         frames: [
-          "H|\\^&|||Erba^H360^LAN|||P|1",
-          "P|1||SMP-26042||WARD_B",
-          "R|4|^^^PLT|92|10^3/uL||L||F"
+          "H|\\^&|||Erba^Chem5X^ASTM|||P|1",
+          "P|1||SMP-26042||BIOCHEM",
+          "R|1|^^^FBS|148|mg/dL||H||F"
         ]
       },
       {
         sampleId: "SMP-26043",
-        patientLabel: "Pre-Op CBC • Collection Center",
-        analyzer: "Biochem + CBC Bridge",
+        patientLabel: "Pre-Op CBC • Port 5000 HL7",
+        analyzer: "Sysmex XN",
         params: [
           { name: "WBC", val: "7.9", unit: "10^3/uL", ref: "4.0 - 11.0", flag: "NORMAL" },
           { name: "RBC", val: "4.88", unit: "10^6/uL", ref: "4.50 - 5.90", flag: "NORMAL" },
@@ -53,59 +53,59 @@
           { name: "MCV", val: "88.0", unit: "fL", ref: "80.0 - 100.0", flag: "NORMAL" }
         ],
         frames: [
-          "H|\\^&|||Sysmex^XP100^LAN|||P|1",
-          "P|1||SMP-26043||COLLECTION",
-          "R|2|^^^HGB|13.8|g/dL||N||F"
+          "MSH|^~\\&|Sysmex|XN|RKLabCore|Lab||ORU^R01|26043|P|2.5",
+          "PID|1||SMP-26043||COLLECTION",
+          "OBX|3|NM|HGB||13.8|g/dL|13.0-17.0|N|||F"
         ]
       },
       {
         sampleId: "SMP-26044",
-        patientLabel: "Fever Profile • ICU Bed 04",
-        analyzer: "Hematology 5-Part",
+        patientLabel: "Lipid & KFT • Port 5001 ASTM",
+        analyzer: "Horiba Yumizen",
         params: [
-          { name: "WBC", val: "16.4", unit: "10^3/uL", ref: "4.0 - 11.0", flag: "HIGH" },
-          { name: "RBC", val: "4.31", unit: "10^6/uL", ref: "4.50 - 5.90", flag: "LOW" },
-          { name: "HGB", val: "11.9", unit: "g/dL", ref: "13.0 - 17.0", flag: "LOW" },
-          { name: "PLT", val: "178", unit: "10^3/uL", ref: "150 - 450", flag: "NORMAL" },
-          { name: "MCV", val: "84.1", unit: "fL", ref: "80.0 - 100.0", flag: "NORMAL" }
+          { name: "CHOL", val: "238", unit: "mg/dL", ref: "< 200", flag: "HIGH" },
+          { name: "TRIG", val: "184", unit: "mg/dL", ref: "< 150", flag: "HIGH" },
+          { name: "HDL", val: "44", unit: "mg/dL", ref: "> 40", flag: "NORMAL" },
+          { name: "UREA", val: "29", unit: "mg/dL", ref: "15 - 45", flag: "NORMAL" },
+          { name: "URIC", val: "6.1", unit: "mg/dL", ref: "3.5 - 7.2", flag: "NORMAL" }
         ],
         frames: [
-          "H|\\^&|||Mindray^BC5000^LAN|||P|1",
-          "P|1||SMP-26044||ICU_04",
-          "R|1|^^^WBC|16.4|10^3/uL||H||F"
+          "H|\\^&|||Horiba^Yumizen^LAN|||P|1",
+          "P|1||SMP-26044||LIPID_KFT",
+          "R|1|^^^CHOL|238|mg/dL||H||F"
         ]
       }
     ],
 
     rkModules: {
       lan: {
-        code: "Module 01 // ASTM Listener",
-        badge: "Zero Manual Typing",
-        desc: "Listens directly on your local subnet for analyzer output packets (Mindray, Erba, Sysmex, Horiba compatible protocols) and maps every CBC or biochemistry parameter into the patient sample record automatically.",
+        code: "Module 01 // Multi-Port TCP Listener",
+        badge: "Ports 5000 / 5001 / 9100",
+        desc: "Non-blocking asyncio TCP server with auto-ACK across Port 5000 (HL7 v2.x MLLP), Port 5001 (ASTM E1394/E1381), and Port 9100 (Line/CSV/RS-232 serial bridges), plus raw hex & ASCII audit logs.",
         specs: [
-          ["Protocol", "ASTM E1381 / E1394 • HL7 over TCP/IP"],
-          ["Capture Latency", "< 1 second on machine print/send"],
-          ["Internet Needed", "None (100% Local LAN)"]
+          ["Port 5000 (HL7)", "Mindray BC-5000/5150, Sysmex XN, Beckman"],
+          ["Port 5001 (ASTM)", "Erba Chem 5X, Horiba Yumizen, Roche Cobas"],
+          ["Port 9100 (Text)", "Semi-auto photometers & RS-232 serial bridges"]
         ]
       },
       network: {
-        code: "Module 02 // Dual Desktop + LAN Web",
-        badge: "Multi-Desk Sync",
-        desc: "Run the core desktop software on your main lab computer while reception, billing desks, and doctors open live test status from any browser or phone connected to your local Wi-Fi.",
+        code: "Module 02 // Unassigned Queue & Review",
+        badge: "FastAPI + SQLite WAL",
+        desc: "Runs on pywebview + SQLite WAL mode for zero-lag local reception, barcode matching, an Unassigned Queue (1-click match if machine sends before registration), and Pathologist review.",
         specs: [
-          ["Host Mode", "Main Lab PC (Windows Desktop)"],
-          ["Client Access", "Any PC, Tablet, or Phone via Local IP"],
-          ["Concurrent Desks", "Reception, Billing, Pathologist & Owner"]
+          ["Reference Engine", "Age & sex biological range flags (HIGH/LOW/NORMAL)"],
+          ["Built-in Panels", "CBC, Glycemic/HbA1c, KFT/RFT, LFT, Lipid Profile"],
+          ["Local LAN Access", "Reception, Pathologist & Owner over local Wi-Fi"]
         ]
       },
       reports: {
-        code: "Module 03 // Automated Dispatch",
-        badge: "1-Click Delivery",
-        desc: "Generates clean, letterhead-ready PDF diagnostic reports with highlighted abnormal flags, then sends directly to patients and referring doctors over WhatsApp and Email.",
+        code: "Module 03 // Dual-Mode A4 Print & Dispatch",
+        badge: "Standard + Letterhead",
+        desc: "Calibrated @media print engine for HP, Canon & Epson A4 printers with Standard mode (clinic masthead, ISO/NABL, dual DMLT+MD signatures, QR code) or 55mm pre-printed Letterhead mode.",
         specs: [
-          ["Flagging", "Automatic High / Low reference alerts"],
-          ["Delivery Channels", "1-Click WhatsApp & Email PDF"],
-          ["Print Support", "Laser A4, Letterhead & Custom Margins"]
+          ["Standard Mode", "Full masthead, bold flags, DMLT/MD sign & QR"],
+          ["Letterhead Mode", "Configurable 55mm top/bottom blank margin"],
+          ["Digital Dispatch", "Instant PDF + 1-Click WhatsApp & Email"]
         ]
       }
     },
@@ -333,6 +333,95 @@
       {
         name: "Microsoft Azure",
         svg: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.2 3.5L6.5 18.5h4.2l1.6-3.8h5.3l1.6 3.8h2.8L15.4 3.5h-2.2z" fill="#1868D8"/><path d="M3 18.5h4.6l4.7-10.5L9.8 4.2 3 18.5z" fill="#38BDF8"/></svg>`
+      }
+    ],
+
+    labCompatibility: [
+      {
+        label: "TCP Listener Ports",
+        items: ["Port 5000 (HL7 v2.x MLLP)", "Port 5001 (ASTM E1394/E1381)", "Port 9100 (Line / CSV / RS-232)"]
+      },
+      {
+        label: "Supported Analyzers",
+        items: ["Mindray BC-5000 / 5150 & BS", "Erba Chem 5X", "Sysmex XN", "Horiba Yumizen", "Roche Cobas", "Beckman Coulter"]
+      },
+      {
+        label: "Built-in Test Panels",
+        items: ["CBC / Hemogram", "Glycemic (FBS, PPBS, HbA1c)", "KFT / RFT", "LFT", "Lipid Profile"]
+      },
+      {
+        label: "Print & Local Engine",
+        items: ["A4 Standard + 55mm Letterhead", "HP / Canon / Epson Laser", "Verification QR + Dual Sign", "FastAPI + pywebview + SQLite WAL"]
+      }
+    ],
+
+    licensingModels: [
+      {
+        variant: "blue",
+        badge: "Pathology & DMLT Labs",
+        title: "RK LabCore Clinic Setup",
+        subtitle: "One-time installation & local ownership—zero forced monthly SaaS fees.",
+        points: [
+          "Windows Desktop app (pywebview + FastAPI + SQLite WAL)",
+          "Multi-port LAN Monitor (Ports 5000 / 5001 / 9100)",
+          "Multi-desk local Wi-Fi browser access + Unassigned Queue",
+          "Standard A4 & 55mm Letterhead print engine + QR verification",
+          "Optional annual support & legacy record migration"
+        ],
+        ctaLabel: "Book LabCore Demo",
+        ctaHref: "contact.html?preset=Lab%20Software%20%2F%20LAN%20Monitor"
+      },
+      {
+        variant: "orange",
+        badge: "Retail, Clothing & Pharmacy",
+        title: "e-Billing & POS Suite",
+        subtitle: "Offline-first Android billing & GST stock control ready on Google Play.",
+        points: [
+          "Flutter-built fast counter billing & GST invoicing",
+          "Thermal (58mm/80mm) & A4 print formats",
+          "Stock tracking, low-stock & expiry alerts",
+          "Customer udhaar / ledger balance tracking"
+        ],
+        ctaLabel: "Get on Google Play",
+        ctaHref: "https://play.google.com/store/apps/details?id=com.codecraftersindia.ebilling",
+        external: true
+      },
+      {
+        variant: "teal",
+        badge: "Freelance & B2B Custom",
+        title: "Custom AI & App Engineering",
+        subtitle: "Fixed-scope or milestone builds engineered directly by our team.",
+        points: [
+          "CRM-linked AI sales & WhatsApp conversational agents",
+          "RAG / LangChain PDF & business intelligence Q&A",
+          "React web dashboards, Flutter apps & Flask/FastAPI APIs",
+          "Legacy Access / Excel / FoxPro to SQL / MySQL migration"
+        ],
+        ctaLabel: "Discuss Custom Scope",
+        ctaHref: "contact.html?preset=Custom%20Desktop%2FWeb%20App"
+      }
+    ],
+
+    productFaqs: [
+      {
+        q: "Which hematology and biochemistry analyzers work with RK LabCore's LAN Monitor?",
+        a: "RK LabCore listens across three dedicated TCP ports: Port 5000 for HL7 v2.x (Mindray BC-5000/5150, Sysmex XN, Beckman Coulter), Port 5001 for ASTM E1394/E1381 (Erba Chem 5X, Horiba Yumizen, Roche Cobas, Mindray BS), and Port 9100 for semi-automated photometers or RS-232 serial bridges sending Line/CSV text."
+      },
+      {
+        q: "What happens if the analyzer sends a sample before reception registers the patient?",
+        a: "No reading is ever lost. RK LabCore holds incoming unmatched results safely in its Unassigned Queue with raw timestamped logs, allowing staff to link the packet to the patient sample in 1 click once registered."
+      },
+      {
+        q: "Can we print on our existing pre-printed laboratory letterhead paper?",
+        a: "Yes. RK LabCore includes both Standard Mode (printing your full lab header, ISO/NABL registration, dual DMLT + MD signatures, and verification QR code on blank A4 paper) and Letterhead Mode (reserving a configurable 55mm top/bottom blank margin for pre-printed stationery) calibrated for HP LaserJet, Canon, and Epson printers."
+      },
+      {
+        q: "Does RK LabCore or e-Billing require an active internet connection?",
+        a: "No. Both systems are 100% offline-first. RK LabCore stores patient and test data locally in SQLite WAL mode for concurrent reception and analyzer speed, while multi-desk access works purely over your local router or Wi-Fi—even during ISP outages."
+      },
+      {
+        q: "Can you migrate our historical records from older lab or billing software?",
+        a: "Yes. Before going live, we audit and cleanly import your existing patient directories, test rates, reference ranges, or product/customer ledgers from older Access, Excel, FoxPro, or SQL databases with zero downtime."
       }
     ]
   };

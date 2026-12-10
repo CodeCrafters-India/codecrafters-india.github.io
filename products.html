@@ -20,7 +20,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles.css?v=11" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "RK LabCore",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "Windows, Local LAN Web",
+    "description": "Local-first pathology laboratory automation suite built with FastAPI, pywebview, and SQLite WAL featuring multi-port HL7/ASTM LAN analyzer capture (Ports 5000, 5001, 9100).",
+    "publisher": {
+      "@type": "Organization",
+      "name": "CodeCraftersIndia",
+      "url": "https://codecrafters-india.github.io/CodeCraftersIndia/"
+    }
+  }
+  </script>
 </head>
 <body data-page="products">
   <div id="siteHeaderMount"></div>
@@ -59,21 +74,21 @@
 
               <h2 class="card-title">RK LabCore — Pathology &amp; Diagnostic Lab Software</h2>
               <p class="card-lead">
-                Complete diagnostic workflow software with direct machine interfacing—built for pathology labs and clinics across India.
+                Lightweight, local-first pathology automation built with FastAPI, pywebview, and SQLite WAL—purpose-designed for DMLT diagnostic centres and pathology clinics in India.
               </p>
 
               <ul class="feature-list">
                 <li>
                   <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>Signature LAN Monitor:</strong> Direct ASTM / TCP-IP live data capture from hematology &amp; biochemistry analyzers with zero manual typing from machine screens.</span>
+                  <span><strong>Multi-Port LAN Monitor (5000 / 5001 / 9100):</strong> Non-blocking HL7 v2.x, ASTM E1394/E1381, and Line/CSV TCP listener with auto-ACK and raw hex/ASCII audit logs.</span>
                 </li>
                 <li>
                   <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>Dual Desktop + Local LAN Web Access:</strong> Run on the main lab PC and access live reports from reception, billing desks, or the owner's phone over local Wi-Fi.</span>
+                  <span><strong>Unassigned Queue &amp; Age/Sex Flagging:</strong> Auto-matches samples by ID/barcode, preserves early machine results in an Unassigned Queue for 1-click linking, and flags CBC/Biochem panels by age &amp; gender.</span>
                 </li>
                 <li>
                   <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  <span><strong>Instant PDF &amp; 1-Click Delivery:</strong> Automatic abnormal value flags with crisp formatted PDF generation and 1-click WhatsApp &amp; Email patient dispatch.</span>
+                  <span><strong>Dual-Mode A4 Print &amp; Instant Dispatch:</strong> Calibrated Standard A4 (ISO/NABL, dual DMLT+MD signatures, QR verification) and 55mm pre-printed Letterhead modes, plus 1-click PDF/WhatsApp.</span>
                 </li>
               </ul>
 
@@ -87,29 +102,29 @@
             <div class="product-inspector" aria-label="RK LabCore Module Explorer">
               <div class="inspector-tabs" role="tablist" aria-label="RK LabCore capabilities">
                 <button type="button" class="inspector-tab is-active" data-module="lan" role="tab" aria-selected="true">LAN Monitor</button>
-                <button type="button" class="inspector-tab" data-module="network" role="tab" aria-selected="false">Local LAN Web</button>
-                <button type="button" class="inspector-tab" data-module="reports" role="tab" aria-selected="false">PDF &amp; WhatsApp</button>
+                <button type="button" class="inspector-tab" data-module="network" role="tab" aria-selected="false">Queue &amp; LAN Web</button>
+                <button type="button" class="inspector-tab" data-module="reports" role="tab" aria-selected="false">A4 Print &amp; Dispatch</button>
               </div>
               <div class="inspector-panel" id="rkInspectorPanel">
                 <div class="inspector-head">
-                  <span class="mono-code">Module 01 // ASTM Listener</span>
-                  <span class="badge badge-emerald-soft">Zero Manual Typing</span>
+                  <span class="mono-code">Module 01 // Multi-Port TCP Listener</span>
+                  <span class="badge badge-emerald-soft">Ports 5000 / 5001 / 9100</span>
                 </div>
                 <p class="inspector-desc">
-                  Listens directly on your local subnet for analyzer output packets (Mindray, Erba, Sysmex, Horiba compatible protocols) and maps every CBC or biochemistry parameter into the patient sample record automatically.
+                  Non-blocking asyncio TCP server with auto-ACK across Port 5000 (HL7 v2.x MLLP), Port 5001 (ASTM E1394/E1381), and Port 9100 (Line/CSV/RS-232 serial bridges), plus raw hex &amp; ASCII audit logs.
                 </p>
                 <div class="inspector-specs">
                   <div class="spec-row">
-                    <span>Protocol</span>
-                    <code>ASTM E1381 / E1394 • HL7 over TCP/IP</code>
+                    <span>Port 5000 (HL7)</span>
+                    <code>Mindray BC-5000/5150, Sysmex XN, Beckman</code>
                   </div>
                   <div class="spec-row">
-                    <span>Capture Latency</span>
-                    <code>&lt; 1 second on machine print/send</code>
+                    <span>Port 5001 (ASTM)</span>
+                    <code>Erba Chem 5X, Horiba Yumizen, Roche Cobas</code>
                   </div>
                   <div class="spec-row">
-                    <span>Internet Needed</span>
-                    <code>None (100% Local LAN)</code>
+                    <span>Port 9100 (Text)</span>
+                    <code>Semi-auto photometers &amp; RS-232 serial bridges</code>
                   </div>
                 </div>
               </div>
@@ -162,10 +177,10 @@
 
                 <div class="monitor-toolbar">
                   <div class="endpoint-info">
-                    <span class="mono-label">TCP/IP ASTM</span>
-                    <code class="mono-code">192.168.1.42:5100</code>
+                    <span class="mono-label">HL7 / ASTM TCP</span>
+                    <code class="mono-code">Ports 5000 / 5001 / 9100</code>
                     <span class="mono-divider">•</span>
-                    <span class="analyzer-name" id="analyzerName">Hematology 5-Part</span>
+                    <span class="analyzer-name" id="analyzerName">Mindray BC-5000</span>
                   </div>
                   <div class="toolbar-controls">
                     <button type="button" class="ctrl-btn" id="toggleStreamBtn" aria-pressed="false">Pause</button>
@@ -230,16 +245,34 @@
             <div class="lan-embedded-compare">
               <div class="comparison-grid" id="comparisonGridMount"></div>
             </div>
+
+            <!-- Supported Instruments, Ports & Panels Matrix -->
+            <div class="compat-matrix" id="labCompatibilityMount" aria-label="Supported Analyzers, Ports, and Panels"></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Engineering Architecture -->
-    <section class="section section-tinted grid-surface-subtle">
+    <!-- Engagement & Licensing Models -->
+    <section class="section section-tinted grid-surface-subtle" id="licensing">
       <div class="container">
         <div class="section-intro centered-intro">
-          <span class="section-kicker">Engineering Architecture</span>
+          <span class="section-kicker kicker-teal">Licensing &amp; Engagement Models</span>
+          <h2 class="section-title">Transparent Setup. Zero Monthly Cloud Lock-In.</h2>
+          <p class="section-desc">
+            Choose local-first clinic licensing, ready-to-use Google Play retail billing, or bespoke freelance AI &amp; software engineering.
+          </p>
+        </div>
+
+        <div class="licensing-grid" id="licensingGridMount"></div>
+      </div>
+    </section>
+
+    <!-- Engineering Architecture -->
+    <section class="section">
+      <div class="container">
+        <div class="section-intro centered-intro">
+          <span class="section-kicker kicker-orange">Engineering Architecture</span>
           <h2 class="section-title">Why Businesses Trust Local-First Software</h2>
           <p class="section-desc">
             Every product is architected for predictable daily performance on real-world clinic, retail, and office hardware.
@@ -247,6 +280,21 @@
         </div>
 
         <div class="arch-grid" id="archGridMount"></div>
+      </div>
+    </section>
+
+    <!-- Buyer FAQ Accordion -->
+    <section class="section section-tinted grid-surface-subtle" id="faq">
+      <div class="container faq-container">
+        <div class="section-intro centered-intro">
+          <span class="section-kicker kicker-coral">Frequently Asked Questions</span>
+          <h2 class="section-title">Everything Lab &amp; Store Owners Ask Before Setup</h2>
+          <p class="section-desc">
+            Practical answers on analyzer compatibility, offline backups, letterhead printing, and data migration.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faqAccordionMount"></div>
       </div>
     </section>
 
@@ -269,10 +317,10 @@
 
   <div id="siteFooterMount"></div>
 
-  <script defer src="components/layout.js?v=8"></script>
-  <script defer src="scripts/data.js?v=9"></script>
-  <script defer src="scripts/sections.js?v=9"></script>
-  <script defer src="scripts/lan-monitor.js"></script>
+  <script defer src="components/layout.js?v=11"></script>
+  <script defer src="scripts/data.js?v=11"></script>
+  <script defer src="scripts/sections.js?v=11"></script>
+  <script defer src="scripts/lan-monitor.js?v=11"></script>
   <script defer src="scripts/main.js"></script>
 </body>
 </html>

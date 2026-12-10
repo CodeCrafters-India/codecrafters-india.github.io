@@ -21,7 +21,30 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "CodeCraftersIndia",
+    "url": "https://codecrafters-india.github.io/CodeCraftersIndia/",
+    "logo": "https://codecrafters-india.github.io/CodeCraftersIndia/CodeCrafters.png",
+    "founder": {
+      "@type": "Person",
+      "name": "Rajkumar Patil"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pandharpur",
+      "addressRegion": "Maharashtra",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://github.com/CodeCrafters-India",
+      "https://play.google.com/store/apps/details?id=com.codecraftersindia.ebilling"
+    ]
+  }
+  </script>
 </head>
 <body data-page="home">
   <!-- Shared Sticky Navbar -->
@@ -98,10 +121,10 @@
 
             <div class="monitor-toolbar">
               <div class="endpoint-info">
-                <span class="mono-label">TCP/IP ASTM</span>
-                <code class="mono-code">192.168.1.42:5100</code>
+                <span class="mono-label">HL7 / ASTM TCP</span>
+                <code class="mono-code">Ports 5000 / 5001 / 9100</code>
                 <span class="mono-divider">•</span>
-                <span class="analyzer-name" id="analyzerName">Hematology 5-Part</span>
+                <span class="analyzer-name" id="analyzerName">Mindray BC-5000</span>
               </div>
               <div class="toolbar-controls">
                 <button type="button" class="ctrl-btn" id="toggleStreamBtn" aria-pressed="false" title="Pause or resume simulated feed">
@@ -360,10 +383,10 @@
   <div id="siteFooterMount"></div>
 
   <!-- Modular Scripts -->
-  <script defer src="components/layout.js?v=8"></script>
-  <script defer src="scripts/data.js?v=10"></script>
-  <script defer src="scripts/sections.js?v=10"></script>
-  <script defer src="scripts/lan-monitor.js"></script>
+  <script defer src="components/layout.js?v=11"></script>
+  <script defer src="scripts/data.js?v=11"></script>
+  <script defer src="scripts/sections.js?v=11"></script>
+  <script defer src="scripts/lan-monitor.js?v=11"></script>
   <script defer src="scripts/main.js"></script>
 </body>
 </html>

@@ -260,6 +260,88 @@
     });
   }
 
+  function renderLabCompatibility() {
+    const mount = document.getElementById("labCompatibilityMount");
+    const groups = CCI.DATA?.labCompatibility;
+    if (!mount || !groups?.length) return;
+
+    mount.innerHTML = groups
+      .map(
+        (grp) => `
+        <div class="compat-group">
+          <h4>${grp.label}</h4>
+          <div class="compat-chips">
+            ${grp.items.map((item) => `<span class="compat-chip">${item}</span>`).join("")}
+          </div>
+        </div>`
+      )
+      .join("");
+  }
+
+  function renderLicensingModels() {
+    const mount = document.getElementById("licensingGridMount");
+    const models = CCI.DATA?.licensingModels;
+    if (!mount || !models?.length) return;
+
+    mount.innerHTML = models
+      .map((m) => {
+        const badgeClass =
+          m.variant === "orange"
+            ? "badge-orange"
+            : m.variant === "teal"
+            ? "badge-emerald"
+            : "badge-blue";
+        const btnClass =
+          m.variant === "orange"
+            ? "btn-orange"
+            : m.variant === "teal"
+            ? "btn-emerald"
+            : "btn-primary";
+
+        const pts = m.points
+          .map((pt) => `<li>${ICONS.check}<span>${pt}</span></li>`)
+          .join("");
+
+        return `
+          <article class="license-card license-${m.variant}">
+            <div class="license-head">
+              <span class="badge ${badgeClass}">${m.badge}</span>
+              <h3>${m.title}</h3>
+              <p>${m.subtitle}</p>
+            </div>
+            <ul class="feature-list compact">${pts}</ul>
+            <a href="${m.ctaHref}"${
+              m.external ? ' target="_blank" rel="noopener noreferrer"' : ""
+            } class="btn ${btnClass} btn-md btn-full">${m.ctaLabel}</a>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
+  function renderProductFaqs() {
+    const mount = document.getElementById("faqAccordionMount");
+    const faqs = CCI.DATA?.productFaqs;
+    if (!mount || !faqs?.length) return;
+
+    mount.innerHTML = faqs
+      .map(
+        (item, idx) => `
+        <details class="faq-item"${idx === 0 ? " open" : ""}>
+          <summary class="faq-question">
+            <span>${item.q}</span>
+            <svg class="faq-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>${item.a}</p>
+          </div>
+        </details>`
+      )
+      .join("");
+  }
+
   CCI.initSections = function () {
     renderSecondaryProducts();
     renderComparison();
@@ -268,6 +350,9 @@
     renderProcessSteps();
     renderFreelanceTechStack();
     renderTechMarquee();
+    renderLabCompatibility();
+    renderLicensingModels();
+    renderProductFaqs();
     initRkModuleTabs();
   };
 })((window.CCI = window.CCI || {}));

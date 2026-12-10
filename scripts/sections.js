@@ -131,6 +131,12 @@
     mount.innerHTML = CCI.DATA.openSourceProjects
       .map((proj) => {
         const meta = proj.tags.map((t) => `<span>${t}</span>`).join("<span>•</span>");
+        const subtitleHtml = proj.subtitle
+          ? `<div class="oss-subtitle mono-code">${proj.subtitle}</div>`
+          : "";
+        const highlightsHtml = Array.isArray(proj.highlights) && proj.highlights.length
+          ? `<ul class="oss-features">${proj.highlights.map((h) => `<li>${h}</li>`).join("")}</ul>`
+          : "";
         return `
           <article class="oss-card" data-category="open-source">
             <div class="oss-card-header">
@@ -141,7 +147,9 @@
               <div class="oss-icon-box" aria-hidden="true">${ICONS[proj.icon] || ICONS.cpu}</div>
             </div>
             <h3 class="oss-title">${proj.title}</h3>
+            ${subtitleHtml}
             <p class="oss-desc">${proj.desc}</p>
+            ${highlightsHtml}
             <div class="oss-meta-strip">${meta}</div>
             <div class="oss-actions">
               <a href="${proj.repoUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-oss-primary btn-md">View on GitHub</a>

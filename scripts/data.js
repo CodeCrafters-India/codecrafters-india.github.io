@@ -201,23 +201,38 @@
 
     openSourceProjects: [
       {
-        badge: "Open Source • Audio / Media Utility",
+        badge: "v2.5.0 • MIT License • Audio DSP",
         icon: "audio",
-        title: "Soniq Max",
-        desc: "High-clarity desktop audio enhancement and sound control utility engineered for crisp playback, custom EQ tuning, and lightweight system performance.",
-        tags: ["Custom EQ Profiles", "Low-Overhead Playback", "Desktop Utility"],
+        title: "Soniq Max Pro",
+        subtitle: "C++17 VST 2.4 (SoniqMaxDSP.dll) + Equalizer APO • 12.65 µs Latency",
+        desc: "System-wide Windows 10/11 psychoacoustic audio suite powered by a custom native 64-bit C++17 VST 2.4 DSP engine inside Equalizer APO—eliminating speaker distortion, boosting dialogue clarity, and dynamically adapting profiles via WASAPI.",
+        highlights: [
+          "10-band parametric EQ (32 Hz – 16 kHz), harmonic bass exciter & 4 ms lookahead brickwall peak limiter",
+          "Soniq Sense daemon: WASAPI endpoint detection (65 Hz speaker guard) & IDE-whitelisted auto profiles",
+          "Fluent Dark CustomTkinter UI with DWM Mica styling, dual-engine mode, tray & global Win32 hotkeys",
+          "Verified with 51 pytest & 25 native C++ automated DSP tests"
+        ],
+        tags: ["Python 3.10+ & C++17", "Equalizer APO / VST 2.4", "WASAPI + CustomTkinter", "76 Automated Tests"],
         repoUrl: "https://github.com/Rajkumsr/Soniq-Max",
         releasesUrl: "https://github.com/Rajkumsr/Soniq-Max/releases/tag/v2.5.0",
         releaseLabel: "Download v2.5.0"
       },
       {
-        badge: "Open Source • Windows System Utility",
+        badge: "Pro Suite v2.0 • Windows 10/11 Utility",
         icon: "cpu",
-        title: "WindowsOptimizer",
-        desc: "Lightweight Windows performance tuning and cleanup utility designed to declutter background bloat, optimize startup services, and keep lab and office PCs running smoothly.",
-        tags: ["Startup Service Control", "Bloat Cleanup", "Lab & Office PC Ready"],
+        title: "Apex Windows Optimizer",
+        subtitle: "Python & Tkinter • Live Registry State & Win32 / DWM APIs",
+        desc: "Dark/light theme-adaptive Windows optimization, privacy, and debloating suite featuring an animated live health gauge, registry state detection, multi-user profile deployment, and headless CLI automation.",
+        highlights: [
+          "Live CPU/RAM telemetry, chassis detection, 1-click Gaming/Battery/Privacy presets & System Restore safety",
+          "Real Registry state inspection ([OPTIMIZED] vs [DEFAULT]), bi-directional undo & Ctrl+F 33+ tweak search",
+          "App debloater (Copilot/Bing/Widgets), DISM & cache cleaner, WinGet updater & 80%/20% battery guard",
+          "Headless CLI flags (--optimize, --gaming, --cleanup, --winget), UAC launcher & system tray mini-mode"
+        ],
+        tags: ["Python & Tkinter", "Win32 / Registry / DWM", "HAGS & DISM Cleaner", "Headless CLI + Tray"],
         repoUrl: "https://github.com/Rajkumsr/WindowsOptimizationSoftware",
-        releasesUrl: "https://github.com/Rajkumsr/WindowsOptimizationSoftware/releases"
+        releasesUrl: "https://github.com/Rajkumsr/WindowsOptimizationSoftware#readme",
+        releaseLabel: "Setup & CLI Guide"
       }
     ],
 

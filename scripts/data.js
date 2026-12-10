@@ -112,14 +112,15 @@
 
     secondaryProducts: [
       {
-        badge: "Retail & Distribution",
-        meta: "Flutter • Android • Offline-First",
+        badge: "Retail, Cloth & Wholesale",
+        meta: "Flutter • SQLite • EN / मराठी / हिन्दी",
         title: "e-Billing & POS Suite",
-        lead: "High-speed billing, stock control, and customer credit management built with Flutter for Indian shopkeepers, retail stores, pharmacies, and wholesale distributors.",
+        lead: "Offline-first Android counter billing, Bluetooth thermal & PDF invoicing, and stock management app built with Flutter (v1.0.5) for Indian retail, cloth, and wholesale shops.",
         features: [
-          "Fast GST-ready invoicing (thermal & A4 print formats)",
-          "Real-time inventory tracking with low-stock & expiry alerts",
-          "Customer udhaar / ledger tracking with instant balance summaries"
+          "Retail, wholesale & override pricing with Cloth (Mtr), Weight (Kg) & per-bill discount modes",
+          "Bluetooth 58/80mm thermal receipts & A4/A5 PDF invoices with GSTIN and UPI QR codes",
+          "7-day sales chart, low-stock alerts, editable invoice history & JSON Downloads backup",
+          "Multilingual UI (English, Marathi & Hindi) with Cash, UPI, Card & Bank payment tracking"
         ],
         primaryAction: {
           label: "Get on Google Play",
@@ -388,14 +389,14 @@
       },
       {
         variant: "orange",
-        badge: "Retail, Clothing & Pharmacy",
+        badge: "Retail, Cloth & Wholesale",
         title: "e-Billing & POS Suite",
-        subtitle: "Offline-first Android billing & GST stock control ready on Google Play.",
+        subtitle: "Free up to 200 invoices offline on Android — optional Pro plans via Google Play.",
         points: [
-          "Flutter-built fast counter billing & GST invoicing",
-          "Thermal (58mm/80mm) & A4 print formats",
-          "Stock tracking, low-stock & expiry alerts",
-          "Customer udhaar / ledger balance tracking"
+          "Free tier: up to 200 invoices in local SQLite storage",
+          "Google Play Pro: ₹49/mo, ₹499/yr, or ₹999 one-time lifetime",
+          "58/80mm Bluetooth thermal + A4/A5 PDF & UPI QR invoices",
+          "English, Marathi & Hindi UI + automatic JSON backups"
         ],
         ctaLabel: "Get on Google Play",
         ctaHref: "https://play.google.com/store/apps/details?id=com.codecraftersindia.ebilling",
@@ -432,11 +433,15 @@
       },
       {
         q: "Does RK LabCore or e-Billing require an active internet connection?",
-        a: "No. Both systems are 100% offline-first. RK LabCore stores patient and test data locally in SQLite WAL mode for concurrent reception and analyzer speed, while multi-desk access works purely over your local router or Wi-Fi—even during ISP outages."
+        a: "No. Both systems are 100% offline-first. RK LabCore stores patient and test data locally in SQLite WAL mode across your local router or Wi-Fi, while e-Billing stores invoices and stock on your Android device in local SQLite with automatic JSON backups to Downloads—working reliably even during internet outages."
+      },
+      {
+        q: "What printers, languages, and pricing tiers does e-Billing & POS Suite support?",
+        a: "e-Billing (com.codecraftersindia.ebilling) supports Bluetooth 58mm/80mm thermal printers and A4/A5 PDF generation with embedded UPI QR codes and GSTIN details. Its interface is localized in English, Marathi, and Hindi, includes a 200-invoice free tier, and offers optional Google Play Pro upgrades (₹49/month, ₹499/year, or ₹999 lifetime)."
       },
       {
         q: "Can you migrate our historical records from older lab or billing software?",
-        a: "Yes. Before going live, we audit and cleanly import your existing patient directories, test rates, reference ranges, or product/customer ledgers from older Access, Excel, FoxPro, or SQL databases with zero downtime."
+        a: "Yes. Before going live, we audit and cleanly import your existing patient directories, test rates, reference ranges, or product catalogs from older Access, Excel, FoxPro, or SQL databases with zero downtime."
       }
     ]
   };
